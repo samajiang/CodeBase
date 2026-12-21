@@ -19,12 +19,22 @@ def fun1():
 
 
 def fun2():
+    #加锁
     lock.acquire()
     global g_num
     for i in range(1000000):
         g_num += 1
     print(g_num)
     lock.release()
+
+
+def fun3():
+    with lock:
+        global g_num
+        for i in range(1000000):
+            g_num += 1
+    print(g_num)
+    print("-" * 23)
 
 if __name__ == '__main__':
     t1 = threading.Thread(target=fun1)
