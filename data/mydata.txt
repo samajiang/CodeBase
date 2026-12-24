@@ -1,0 +1,6 @@
+[06:27:43(071ms) UTC][   INFO][               ]: == Initialization - Crash Handler v2.2.0 ==
+[06:27:43(071ms) UTC][  ERROR][        CMDLINE]: The required argument --project hasn't been received / initialized correctly.
+[06:27:43(071ms) UTC][  ERROR][        CMDLINE]: Fatal error has occurred when analyzing the received command line.
+[06:27:43(072ms) UTC][   INFO][           CORE]: Crash handler - Version 2.2.0
+[06:27:43(072ms) UTC][   INFO][           CORE]: Game Engine   - Version 
+[06:27:43(072ms) UTC][   INFO][               ]: == Closing the logfile ==
